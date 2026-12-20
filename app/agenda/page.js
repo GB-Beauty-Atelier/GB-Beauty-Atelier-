@@ -25,8 +25,8 @@ export default function Agenda(){
       <section className="card"><h2>Prenotazioni</h2>
         {data.bookings.length===0&&<p>Nessuna prenotazione.</p>}
         {data.bookings.map(b=><div className="row" key={b.id}>
-          <span><b>{b.date} · {fmt(b.start_min)}</b><br/>{b.service_name}<br/>
-            <span className="small">{b.customer_name} · {b.customer_phone}</span></span>
+          <span><b>{b.date} · {fmt(b.start_min)}–{fmt(b.start_min+b.duration)}</b><br/>{b.service_name}<br/>
+            <span className="small">{b.duration} minuti · {b.price} € · {b.customer_name} · {b.customer_phone}</span></span>
           <span style={{textAlign:"right"}}>
             <span className={"tag"+(b.status==="confirmed"?" conf":"")}>
               {b.status==="confirmed"?"Confermata":"In attesa WhatsApp"}</span><br/>

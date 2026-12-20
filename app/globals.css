@@ -26,3 +26,8 @@ input{width:100%;padding:13px;border:1px solid #dfb7bd;border-radius:12px;margin
 .row{display:flex;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid #f0dadd}
 .tag{font-size:12px;border-radius:999px;padding:2px 9px;background:#f6e3c8;color:#8a5a1f}
 .tag.conf{background:#d9f2df;color:#1c7a3d}
+.service.sel{border-color:#c9a24b;background:#fdf0f2;box-shadow:0 0 0 1px #c9a24b inset}
+.summary{position:sticky;bottom:12px;background:rgba(255,251,248,.96);border:1px solid #c9a24b;
+ border-radius:18px;padding:14px 16px;margin-top:18px;text-align:center;font-weight:600;
+ box-shadow:0 8px 24px rgba(91,35,51,.16)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
